@@ -29,7 +29,7 @@ S.no | Name | Roll no | Interests
 
 ## Uploading an Image
 
-
+![Lightpic](https://github.com/kalpanakurapaty/MarkdownPractice/blob/main/IMG_2881.jpg)
 
 
 
